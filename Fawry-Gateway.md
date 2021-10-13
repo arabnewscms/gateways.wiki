@@ -10,6 +10,13 @@ Fawry service is an available Egyptian electronic payment service that can be us
 This part is based on the following link. You can view the content of the link and compare it with what is presented in this article to know how to include your paths in an organized manner.
  [developer.fawrystaging](https://developer.fawrystaging.com/docs/server-apis/server-apis-overview)
 
+all available methods 
+```
+//Phpanonymous\Geteways\Payments\Fawry
+// this package using guzzel package should be installed on your project 
+	// available payment methods and cancel and refund api
+	protected $methods = ['CARD', 'MWALLET', 'PAYATFAWRY', 'VALU', 'CASHONDELIVERY', 'REFUND', 'CANCEL'];
+```
 
 ### Create Payments Using Card & 3D Secure Authentication Card Payments
 
