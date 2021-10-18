@@ -7,7 +7,7 @@ It is definitely a safe, good, and easy-to-use payment gateway that does not nee
 
 Therefore, I did not hesitate even for a moment in preparing and facilitating its tools in a better way and also faster without the need to write more codes inside this package
 
-
+Login to your Account to get `secret_key & token` from dashboard : https://demo.myfatoorah.com/En/All/Account/LogIn
 Let me explain a few things to you
 
 After installing the package  you need to prepare `config/gateways.php` file
