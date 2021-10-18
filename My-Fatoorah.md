@@ -96,7 +96,7 @@ Once you use this function, you will be able to transfer the user to the portal 
 Such as the invoice link and the status of the process and so on...
 
 ### 2. Gateway Integration
-To initiate payment
+#### initiate payment
  
 This is the special method according to the following link : https://myfatoorah.readme.io/docs/initiate-payment
 ```
@@ -126,7 +126,7 @@ $data = [
 // return @array PaymentMethods
 return gateway('myfatoorah')->query($data)->init();
 ```
-To Execute Payment
+#### Execute Payment
 
 According to the parameters in the following link : https://myfatoorah.readme.io/docs/execute-payment
 
@@ -200,7 +200,8 @@ Such as the invoice link and the status of the process and so on...
 
 ### 4. Tokenization
 
-Tokenization (Save the payment card using a token) 
+#### Tokenization 
+(Save the payment card using a token) 
 
 https://myfatoorah.readme.io/docs/tokenization-sample-code
 
@@ -264,7 +265,8 @@ return gateway('myfatoorah')
 Once you use this function, you will be able to transfer the user to the portal to complete the payment of the bill directly, and in the event of not using it, the data for the process will be returned to you
 Such as the invoice link and the status of the process and so on...
 
-CancelToken : https://myfatoorah.readme.io/docs/canceltoken
+#### CancelToken 
+ https://myfatoorah.readme.io/docs/canceltoken
 
 ```
 // CancelToken https://myfatoorah.readme.io/docs/canceltoken
@@ -306,7 +308,7 @@ return gateway('myfatoorah')
 
 Recurring Payment https://myfatoorah.readme.io/docs/recurring-payment
 
-Execute Payments automatically
+#### Execute Payments automatically
 ```
 // Recurring Payment https://myfatoorah.readme.io/docs/recurring-payment
 // Execute Payments automatically
@@ -354,7 +356,8 @@ return gateway('myfatoorah')->getRecurringList();
 ```
 ### 6. Payment Inquiry
 
-GetPaymentStatus https://myfatoorah.readme.io/docs/get-payment-status
+#### GetPaymentStatus 
+https://myfatoorah.readme.io/docs/get-payment-status
 
 ```
 // GetPaymentStatus https://myfatoorah.readme.io/docs/get-payment-status
@@ -368,7 +371,8 @@ return gateway('myfatoorah')
 
 ### 7. Refund
 
-MakeRefund https://myfatoorah.readme.io/docs/get-payment-status
+#### MakeRefund 
+https://myfatoorah.readme.io/docs/get-payment-status
 
 ```
 // return @array
@@ -388,7 +392,8 @@ return gateway('myfatoorah')
 
 
 ### 8. Shipping
-Create Shipping Invoice  : https://myfatoorah.readme.io/docs/shipping
+#### Create Shipping Invoice  
+ https://myfatoorah.readme.io/docs/shipping
 
 ```
 // GetCountries https://myfatoorah.readme.io/docs/get-countries
@@ -430,7 +435,8 @@ return gateway('myfatoorah')->calculate([
 ]);
 ```
 
-Create Invoice Link with Shipping : https://myfatoorah.readme.io/docs/shipping-sample-code
+#### Create Invoice Link with Shipping 
+ https://myfatoorah.readme.io/docs/shipping-sample-code
 
 ```
 return gateway('myfatoorah')
@@ -464,7 +470,8 @@ return gateway('myfatoorah')
 	//->redirect() // auto redirect to invoice LINK {you can remove this method}
 	->create();
 ```
-Gateway Integration with Shipping (InitiatePayment with Shipping)
+#### Gateway Integration with Shipping 
+(InitiatePayment with Shipping)
 https://myfatoorah.readme.io/docs/shipping-sample-code
 ```
 //Gateway Integration with Shipping
@@ -582,10 +589,10 @@ return gateway('myfatoorah')
 	->exec(20); /* 20 LIKE Visa/Master Direct OR 9 LIKE Visa/Master Direct 3DS Flow Method ID from PaymentMethodsId */
 ```
 
-
 ### 9. Supplier
 
-CreateSupplier https://myfatoorah.readme.io/docs/create-supplier
+#### CreateSupplier 
+https://myfatoorah.readme.io/docs/create-supplier
 ```
 //CreateSupplier https://myfatoorah.readme.io/docs/create-supplier
 return gateway('myfatoorah')->createSupplier([
@@ -602,7 +609,8 @@ return gateway('myfatoorah')->createSupplier([
 	'IsActive' => true,
 ]);
 ```
-Edit Supplier https://myfatoorah.readme.io/docs/edit-supplier
+#### Edit Supplier 
+https://myfatoorah.readme.io/docs/edit-supplier
 
 ```
 //Edit Supplier https://myfatoorah.readme.io/docs/edit-supplier
@@ -622,7 +630,8 @@ return gateway('myfatoorah')->editSupplier([
 	'IsActive' => true,
 ]);
 ```
-GET ALL Supplier https://myfatoorah.readme.io/docs/get-suppliers
+#### GET ALL Supplier 
+https://myfatoorah.readme.io/docs/get-suppliers
 
 ```
 //GET ALL Supplier https://myfatoorah.readme.io/docs/get-suppliers
@@ -630,7 +639,8 @@ return gateway('myfatoorah')->GetSuppliers();
 
 ```
 
-GetSupplierDeposits https://myfatoorah.readme.io/docs/get-supplier-deposits
+#### GetSupplierDeposits 
+https://myfatoorah.readme.io/docs/get-supplier-deposits
 ```
 //GetSupplierDeposits https://myfatoorah.readme.io/docs/get-supplier-deposits
 return gateway('myfatoorah')->GetSupplierDeposits([
@@ -642,7 +652,8 @@ return gateway('myfatoorah')->GetSupplierDeposits([
 	// 'sortDirection' => '',
 ]);
 ```
-GetSupplierDocuments https://myfatoorah.readme.io/docs/get-supplier-documents
+#### GetSupplierDocuments 
+https://myfatoorah.readme.io/docs/get-supplier-documents
 
 ```
 
@@ -653,7 +664,8 @@ return gateway('myfatoorah')->GetSupplierDocuments([
 ]);
 ```
 
-GetSupplierDashboard https://myfatoorah.readme.io/docs/get-supplier-dashboard
+#### GetSupplierDashboard 
+https://myfatoorah.readme.io/docs/get-supplier-dashboard
 
 ```
 //GetSupplierDashboard https://myfatoorah.readme.io/docs/get-supplier-dashboard
@@ -661,7 +673,8 @@ return gateway('myfatoorah')->GetSupplierDashboard([
 	'SupplierCode' => 5,
 ]);
 ```
-UploadSupplierDocument https://myfatoorah.readme.io/docs/upload-supplier-document
+#### UploadSupplierDocument 
+https://myfatoorah.readme.io/docs/upload-supplier-document
 ```
 Route::get('upload/file', function () {
 	return '
