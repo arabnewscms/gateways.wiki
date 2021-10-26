@@ -42,7 +42,7 @@ We will follow up with quick details all the following steps
 
 
 
-### 1. Create Invoice
+## 1. Create Invoice
 
 The method of creating an invoice can be used in this way
 
@@ -98,7 +98,7 @@ return gateway('fawaterak')->method('METHODS')->all();
 ```
 
 
-### 3. Execute Payment (Step 2)
+## 3. Execute Payment (Step 2)
 
 Refer to the following link for the values you should use, knowing that the default values are the same as those shown in the current code
 
