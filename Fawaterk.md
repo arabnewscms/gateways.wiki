@@ -29,8 +29,10 @@ set your api key & mode sandbox or live in section payment
 
 We will follow up with quick details all the following steps
 
-1 - Create Invoice OR SendPayment
-2 - Get payment methods (Step 1)
-3 - Execute Payment (Step 2)
+1. Create Invoice OR SendPayment
+
+1. Get payment methods (Step 1)
+
+1. Execute Payment (Step 2)
 
 
