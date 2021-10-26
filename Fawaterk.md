@@ -1,5 +1,10 @@
 # Fawaterk
 
+
+[![https://fawaterk.com/](https://fawaterk.com/wp-content/uploads/2021/02/Fawaterk-Logo-1_en.png)](https://fawaterk.com/)
+
+
+
 in this page we are explain how to use Fawaterk gateway payment https://fawaterak-api.readme.io/reference/overview
 
 
@@ -31,8 +36,107 @@ We will follow up with quick details all the following steps
 
 1. Create Invoice OR SendPayment
 
-1. Get payment methods (Step 1)
+2. Get payment methods (Step 1)
 
-1. Execute Payment (Step 2)
+3. Execute Payment (Step 2)
 
+
+
+### 1. Create Invoice
+
+The method of creating an invoice can be used in this way
+
+
+Refer to the following link for the values you should use, knowing that the default values are the same as those shown in the current code
+
+https://fawaterak-api.readme.io/reference/sendpayment
+
+```
+// Create Invoice OR SendPayment
+//https://fawaterak-api.readme.io/reference/sendpayment
+return gateway('fawaterak')
+	->method('INVOICE')
+	->query([
+		'cartTotal' => 50,
+		'currency' => 'EGP',
+		'customer' => [
+			"first_name" => "php",
+			"last_name" => "anonymous",
+			"email" => "php.anonymous1@gmail.com",
+			"phone" => "0123456789",
+			"address" => "test address",
+		],
+		'cartItems' => [
+			[
+				"name" => "this is test order title",
+				"price" => "25",
+				"quantity" => "1",
+			],
+			[
+				"name" => "this is test order title",
+				"price" => "25",
+				"quantity" => "1",
+			],
+		],
+	])
+	//	->redirect() //  to auto redirect to invoice url you can remove it
+	->create();
+
+```
+
+->redirect() This function can take you directly to the payment link
+
+It can be deleted if you want to use the link on an internal page in your application
+
+### 2. Get payment methods (Step 1)
+
+```
+// Get payment methods (Step 1)
+//https://fawaterak-api.readme.io/reference/initiatepayment
+return gateway('fawaterak')->method('METHODS')->all();
+ 
+```
+
+
+### 3. Execute Payment (Step 2)
+
+Refer to the following link for the values you should use, knowing that the default values are the same as those shown in the current code
+
+https://fawaterak-api.readme.io/reference/inetail-payment-1
+
+```
+
+// Execute Payment (Step 2)
+//https://fawaterak-api.readme.io/reference/inetail-payment-1
+return gateway('fawaterak')
+	->method('PAY')
+	->query([
+		'payment_method_id' => 2, //2 , 3 etc ...
+		'cartTotal' => 50,
+		'currency' => 'EGP',
+		'customer' => [
+			"first_name" => "php",
+			"last_name" => "anonymous",
+			"email" => "php.anonymous1@gmail.com",
+			"phone" => "012345678910",
+			"address" => "test address",
+		],
+		'cartItems' => [
+			[
+				"name" => "this is test order title",
+				"price" => "25",
+				"quantity" => "1",
+			],
+			[
+				"name" => "this is test order title",
+				"price" => "25",
+				"quantity" => "1",
+			],
+		],
+	])
+	//	->redirect() //  to auto redirect to invoice url you can remove it
+	->create();
+```
+
+That's it
 
