@@ -88,7 +88,7 @@ return gateway('fawaterak')
 
 It can be deleted if you want to use the link on an internal page in your application
 
-### 2. Get payment methods (Step 1)
+## 2. Get payment methods (Step 1)
 
 ```
 // Get payment methods (Step 1)
