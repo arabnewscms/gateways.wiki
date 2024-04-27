@@ -40,6 +40,8 @@ We will follow up with quick details all the following steps
 
 3. Execute Payment (Step 2)
 
+4. Get Payment Or Invoice Data by Invoice_id
+
 
 
 ## 1. Create Invoice
@@ -136,6 +138,16 @@ return gateway('fawaterak')
 	])
 	//	->redirect() //  to auto redirect to invoice url you can remove it
 	->create();
+```
+
+according to Get Transaction Data
+https://fawaterak-api.readme.io/reference/get-transaction-data
+
+you can query and get the invoice details to check if paid,unpaid or other status 
+
+```
+// you can use request('invoice_id') or put your invoice id 
+gateway('fawaterak')->method('getInvoiceData')->id(123456);
 ```
 
 That's it
